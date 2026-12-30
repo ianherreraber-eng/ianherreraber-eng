@@ -1,128 +1,93 @@
 <svg width="850" height="220" viewBox="0 0 850 220" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#090218" />
-      <stop offset="55%" stop-color="#1A0633" />
-      <stop offset="100%" stop-color="#3B0B59" />
+    
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E0305" />
+      <stop offset="40%" stop-color="#23060C" />
+      <stop offset="65%" stop-color="#400A15" />
+      <stop offset="100%" stop-color="#120305" />
     </linearGradient>
 
-    <linearGradient id="sun" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFE600" />
-      <stop offset="50%" stop-color="#FF2A85" />
-      <stop offset="100%" stop-color="#9D00FF" />
-    </linearGradient>
-
-    <linearGradient id="gridFade" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FF007F" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0.25" />
-    </linearGradient>
-
-    <filter id="glowCyan" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3" result="blur" />
+    
+    <filter id="glowRed" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
 
-    <filter id="glowPink" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="4" result="blur" />
+    <filter id="glowAmber" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
-
-    <clipPath id="sunClip">
-      <rect x="355" y="18" width="140" height="62" />
-      <rect x="355" y="84" width="140" height="10" />
-      <rect x="355" y="98" width="140" height="8" />
-      <rect x="355" y="110" width="140" height="6" />
-      <rect x="355" y="120" width="140" height="5" />
-      <rect x="355" y="129" width="140" height="4" />
-    </clipPath>
 
     <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#000000" fill-opacity="0.22" />
+      <rect width="4" height="1" fill="#000000" fill-opacity="0.25" />
     </pattern>
   </defs>
 
   <style>
     .title {
-      font-family: 'Segoe UI', 'Courier New', monospace;
-      font-size: 32px;
+      font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+      font-size: 34px;
       font-weight: 900;
-      letter-spacing: 5px;
+      letter-spacing: 4px;
       fill: #FFFFFF;
-      animation: pulse 3s ease-in-out infinite;
     }
     .subtitle {
       font-family: 'Courier New', monospace;
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 700;
-      letter-spacing: 3px;
-      fill: #00F0FF;
+      letter-spacing: 2.5px;
+      fill: #F59E0B;
     }
     .cursor {
-      fill: #FF007F;
+      fill: #EF4444;
       animation: blink 1s step-end infinite;
     }
-    .grid-h {
-      stroke: url(#gridFade);
+    .circuit-line {
+      stroke: #DC2626;
       stroke-width: 1.2;
-      animation: gridPulse 4s ease-in-out infinite;
+      stroke-opacity: 0.55;
+      fill: none;
     }
-    @keyframes pulse {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.88; }
+    .circuit-node {
+      fill: #F59E0B;
+      opacity: 0.85;
     }
     @keyframes blink {
       0%, 50% { opacity: 1; }
       51%, 100% { opacity: 0; }
     }
-    @keyframes gridPulse {
-      0%, 100% { stroke-opacity: 0.85; }
-      50% { stroke-opacity: 0.45; }
-    }
   </style>
 
   
-  <rect width="850" height="220" rx="12" fill="url(#sky)" />
+  <rect width="850" height="220" rx="10" fill="url(#bgGrad)" />
 
   
-  <circle cx="80" cy="35" r="1.2" fill="#00F0FF" opacity="0.8" />
-  <circle cx="190" cy="60" r="1" fill="#FFFFFF" opacity="0.7" />
-  <circle cx="260" cy="25" r="1.5" fill="#FF007F" opacity="0.8" />
-  <circle cx="620" cy="40" r="1.3" fill="#00F0FF" opacity="0.8" />
-  <circle cx="710" cy="22" r="1" fill="#FFFFFF" opacity="0.6" />
-  <circle cx="780" cy="65" r="1.4" fill="#FF007F" opacity="0.8" />
-
-  
-  <circle cx="425" cy="88" r="62" fill="url(#sun)" clip-path="url(#sunClip)" filter="url(#glowPink)" />
-
-  
-  <line x1="0" y1="145" x2="850" y2="145" stroke="#FF007F" stroke-width="2" filter="url(#glowPink)" />
-  <g class="grid-h">
-    <line x1="0" y1="158" x2="850" y2="158" />
-    <line x1="0" y1="174" x2="850" y2="174" />
-    <line x1="0" y1="194" x2="850" y2="194" />
-    <line x1="0" y1="216" x2="850" y2="216" />
-  </g>
-  <g stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1">
-    <line x1="425" y1="145" x2="425" y2="220" />
-    <line x1="360" y1="145" x2="260" y2="220" />
-    <line x1="295" y1="145" x2="95" y2="220" />
-    <line x1="230" y1="145" x2="-80" y2="220" />
-    <line x1="490" y1="145" x2="590" y2="220" />
-    <line x1="555" y1="145" x2="755" y2="220" />
-    <line x1="620" y1="145" x2="930" y2="220" />
+  <g stroke="#7F1D1D" stroke-width="0.7" stroke-opacity="0.3" fill="none">
+    <polygon points="20,80 50,40 100,55 70,110" />
+    <polygon points="50,40 120,30 150,70 100,55" />
+    <polygon points="20,80 70,110 40,150 10,130" />
+    <polygon points="70,110 150,70 180,120 130,150 70,110" />
+    <polygon points="40,150 130,150 100,190 30,180" />
   </g>
 
   
-  <text x="425" y="102" text-anchor="middle" class="title" filter="url(#glowCyan)">IAN HERRERA BERMUDEZ</text>
-  <text x="425" y="132" text-anchor="middle" class="subtitle" filter="url(#glowCyan)">SYSADMIN • DEVOPS • BLUE TEAM // CDMX<tspan class="cursor"> █</tspan></text>
+  <path d="M150,40 L190,40 L210,60 M120,130 L160,130 L180,150 L200,150" class="circuit-line" />
+  <circle cx="210" cy="60" r="2.5" class="circuit-node" filter="url(#glowAmber)" />
+  <circle cx="200" cy="150" r="2" class="circuit-node" />
 
   
-  <rect width="850" height="220" rx="12" fill="url(#scanlines)" />
-  <rect x="1" y="1" width="848" height="218" rx="12" fill="none" stroke="#9D00FF" stroke-opacity="0.6" stroke-width="1.5" />
-</svg>
+  <g transform="translate(45, 135) scale(0.65)" filter="url(#glowRed)">
+    <path d="M12,2 L2,6 V14 C2,19.5 6.3,24.5 12,26 C17.7,24.5 22,19.5 22,14 V6 L12,2 Z" fill="#991B1B" opacity="0.8" />
+    <path d="M12,4 L4,7.2 V13.5 C4,18.2 7.4,22.4 12,23.8 V4 Z" fill="#EF4444" opacity="0.9" />
+  </g>
+
+  
+  <path d="M680,60 L730,60 L750,80 M710,140 L760,140 L780,165 M650,170 L690,170 L710,190" class="circuit-line" />
+  
