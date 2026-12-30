@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./banner.svg?v=2" alt="Ian Herrera Bermudez - Synthwave Banner" width="100%" />
+  <img src="./banner.svg?v=3" alt="Ian Herrera Bermudez - Cyber Red Banner" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://ian-herrera.netlify.app"><img src="https://img.shields.io/badge/PORTAFOLIO-ian--herrera.netlify.app-FF007F?style=for-the-badge&logo=netlify&logoColor=white&labelColor=0D0221" alt="Portafolio"/></a>
-  <a href="https://www.linkedin.com/in/ian-herrera-bermudez-28a716209"><img src="https://img.shields.io/badge/LINKEDIN-Ian%20Herrera-00F0FF?style=for-the-badge&logo=linkedin&logoColor=0D0221&labelColor=0D0221" alt="LinkedIn"/></a>
-  <a href="mailto:ianherreraber@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contacto-9D00FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D0221" alt="Email"/></a>
+  <a href="https://ian-herrera.netlify.app"><img src="https://img.shields.io/badge/PORTAFOLIO-ian--herrera.netlify.app-991B1B?style=for-the-badge&logo=netlify&logoColor=white&labelColor=170407" alt="Portafolio"/></a>
+  <a href="https://www.linkedin.com/in/ian-herrera-bermudez-28a716209"><img src="https://img.shields.io/badge/LINKEDIN-Ian%20Herrera-B91C1C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=170407" alt="LinkedIn"/></a>
+  <a href="mailto:ianherreraber@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contacto-D97706?style=for-the-badge&logo=gmail&logoColor=white&labelColor=170407" alt="Email"/></a>
 </p>
 
 ---
@@ -18,23 +18,23 @@ Estudiante de **Ingeniería en Sistemas Computacionales (UNITEC)** con experienc
 ### 🛠️ Stack Técnico
 
 **Infraestructura & Seguridad**
-![Linux](https://img.shields.io/badge/Linux-0D0221?style=flat-square&logo=linux&logoColor=00F0FF)
-![Windows 11](https://img.shields.io/badge/Windows%2011-0D0221?style=flat-square&logo=windows&logoColor=00F0FF)
-![Docker](https://img.shields.io/badge/Docker-0D0221?style=flat-square&logo=docker&logoColor=00F0FF)
-![UFW & Fail2Ban](https://img.shields.io/badge/UFW%20%26%20Fail2Ban-0D0221?style=flat-square&logo=linux&logoColor=FF007F)
-![Cisco](https://img.shields.io/badge/Cisco%20Packet%20Tracer-0D0221?style=flat-square&logo=cisco&logoColor=00F0FF)
+![Linux](https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux&logoColor=EF4444)
+![Windows 11](https://img.shields.io/badge/Windows%2011-18181B?style=flat-square&logo=windows&logoColor=EF4444)
+![Docker](https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=F59E0B)
+![UFW & Fail2Ban](https://img.shields.io/badge/UFW%20%26%20Fail2Ban-18181B?style=flat-square&logo=linux&logoColor=EF4444)
+![Cisco](https://img.shields.io/badge/Cisco%20Packet%20Tracer-18181B?style=flat-square&logo=cisco&logoColor=EF4444)
 
 **DevOps & Código**
-![Python](https://img.shields.io/badge/Python-0D0221?style=flat-square&logo=python&logoColor=FF007F)
-![C#](https://img.shields.io/badge/C%23-0D0221?style=flat-square&logo=csharp&logoColor=9D00FF)
-![Bash](https://img.shields.io/badge/Bash-0D0221?style=flat-square&logo=gnubash&logoColor=00F0FF)
-![PowerShell](https://img.shields.io/badge/PowerShell-0D0221?style=flat-square&logo=powershell&logoColor=00F0FF)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0D0221?style=flat-square&logo=githubactions&logoColor=FF007F)
-![Git](https://img.shields.io/badge/Git-0D0221?style=flat-square&logo=git&logoColor=FF007F)
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=F59E0B)
+![C#](https://img.shields.io/badge/C%23-18181B?style=flat-square&logo=csharp&logoColor=EF4444)
+![Bash](https://img.shields.io/badge/Bash-18181B?style=flat-square&logo=gnubash&logoColor=EF4444)
+![PowerShell](https://img.shields.io/badge/PowerShell-18181B?style=flat-square&logo=powershell&logoColor=F59E0B)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-18181B?style=flat-square&logo=githubactions&logoColor=EF4444)
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=EF4444)
 
 **Gestión Corporativa**
-![ServiceNow](https://img.shields.io/badge/ServiceNow-0D0221?style=flat-square&logo=servicenow&logoColor=00F0FF)
-![Active Directory](https://img.shields.io/badge/Active%20Directory%20%26%20Intune-0D0221?style=flat-square&logo=microsoft&logoColor=9D00FF)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-18181B?style=flat-square&logo=servicenow&logoColor=EF4444)
+![Active Directory](https://img.shields.io/badge/Active%20Directory%20%26%20Intune-18181B?style=flat-square&logo=microsoft&logoColor=F59E0B)
 
 ---
 
