@@ -50,7 +50,7 @@
   <style>
     .title {
       font-family: 'Segoe UI', 'Courier New', monospace;
-      font-size: 36px;
+      font-size: 32px;
       font-weight: 900;
       letter-spacing: 5px;
       fill: #FFFFFF;
@@ -120,8 +120,7 @@
 
   
   <text x="425" y="102" text-anchor="middle" class="title" filter="url(#glowCyan)">IAN HERRERA BERMUDEZ</text>
-  <text x="425" y="132" text-anchor="middle" class="subtitle" filter="url(#glowCyan)">SYSADMIN • DEVOPS • BLUE TEAM // CDMX</text>
-  <rect x="615" y="120" width="8" height="14" class="cursor" />
+  <text x="425" y="132" text-anchor="middle" class="subtitle" filter="url(#glowCyan)">SYSADMIN • DEVOPS • BLUE TEAM // CDMX<tspan class="cursor"> █</tspan></text>
 
   
   <rect width="850" height="220" rx="12" fill="url(#scanlines)" />
