@@ -90,4 +90,30 @@
 
   
   <path d="M680,60 L730,60 L750,80 M710,140 L760,140 L780,165 M650,170 L690,170 L710,190" class="circuit-line" />
+  <circle cx="750" cy="80" r="2.5" class="circuit-node" filter="url(#glowAmber)" />
+  <circle cx="780" cy="165" r="2" class="circuit-node" />
+  <circle cx="710" cy="190" r="2.5" class="circuit-node" filter="url(#glowAmber)" />
+
   
+  <g transform="translate(765, 45) scale(0.75)" filter="url(#glowRed)">
+    <path d="M12,2 L2,6 V14 C2,19.5 6.3,24.5 12,26 C17.7,24.5 22,19.5 22,14 V6 L12,2 Z" fill="#991B1B" opacity="0.8" />
+    <path d="M12,4 L4,7.2 V13.5 C4,18.2 7.4,22.4 12,23.8 V4 Z" fill="#EF4444" opacity="0.9" />
+  </g>
+
+  
+  <circle cx="320" cy="35" r="1.5" fill="#EF4444" opacity="0.4" />
+  <circle cx="580" cy="185" r="1.5" fill="#EF4444" opacity="0.4" />
+  <circle cx="720" cy="115" r="2" class="circuit-node" />
+
+  
+  <text x="425" y="104" text-anchor="middle" class="title" filter="url(#glowRed)">IAN HERRERA BERMUDEZ</text>
+  
+  
+  <text x="425" y="136" text-anchor="middle" class="subtitle" filter="url(#glowAmber)">SYSADMIN • DEVOPS • BLUE TEAM // CDMX<tspan class="cursor"> █</tspan></text>
+
+  
+  <rect width="850" height="220" rx="10" fill="url(#scanlines)" />
+  
+  
+  <rect x="1" y="1" width="848" height="218" rx="10" fill="none" stroke="#DC2626" stroke-opacity="0.45" stroke-width="1.2" />
+</svg>
